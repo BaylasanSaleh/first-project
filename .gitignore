@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+node_modules/
+npm-debug.log
+dist/
+build/
+*.min.js
+.env
+.env.local
